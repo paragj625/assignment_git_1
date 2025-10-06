@@ -1,3 +1,5 @@
 This is a initial file
 
 Performing reset oprations
+
+Performing Hard reset
