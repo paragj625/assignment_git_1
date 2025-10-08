@@ -3,3 +3,6 @@ This is a initial file
 Performing reset oprations
 
 Performing Hard reset
+
+
+creating merge conflict
